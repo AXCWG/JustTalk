@@ -1,0 +1,63 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto',
+    'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans',
+    'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  height: 100%;
+}
+html{
+  height: 100%;
+}
+#root{
+  height: 100%;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+@font-face {
+  font-family: bitmap-song-12;
+  src: local("bitmap-song-12"), url("./assets/WenQuanYi Bitmap Song 12px.woff2") format("woff2") ;
+}
+@font-face {
+  font-family: bitmap-song-13;
+  src: local("bitmap-song-13"), url("./assets/WenQuanYi Bitmap Song 13px.woff2") format("woff2") ;
+}
+@font-face {
+  font-family: bitmap-song-14;
+  src: local("bitmap-song-14"), url("./assets/WenQuanYi Bitmap Song 14px.woff2") format("woff2") ;
+}
+@font-face {
+  font-family: bitmap-song-15;
+  src: local("bitmap-song-15"), url("./assets/WenQuanYi Bitmap Song 15px.woff2") format("woff2") ;
+}
+@font-face {
+  font-family: bitmap-song-16;
+  src: local("bitmap-song-16"), url("./assets/WenQuanYi Bitmap Song 16px.woff2") format("woff2") ;
+}
+@font-face {
+  font-family: BigBlue;
+  src: local("BigBlue"), url("./assets/BigBlueTerm437NerdFontMono-Regular.woff2") format("woff2");
+}
+#text-container, button, input{
+  font-family:  BigBlue, bitmap-song-16, sans-serif;
+  font-size: 16px;
+  text-rendering: geometricPrecision;
+  min-width: 0;
+}
+#text-container{
+  color: #00ff00;
+}
+input{
+  filter: invert();
+  border-radius: 0;
+  padding: 5px;
+}
+button{
+  padding-left: 15px;
+  padding-right: 15px;
+  min-width: 63px;
+}
